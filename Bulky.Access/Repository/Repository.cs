@@ -28,7 +28,7 @@ namespace Bulky.DataAccess.Repository
         public T Get(Expression<Func<T, bool>> filter)
         {
             IQueryable<T> query = dbSet;
-            query.Where(filter);
+            query = query.Where(filter);   // FIX: Assign the filtered query back to query
             return query.FirstOrDefault();
         }
 
