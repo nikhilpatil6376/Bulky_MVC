@@ -32,10 +32,10 @@ namespace BulkyBook.DataAccess.Repository
                 objFromDb.Description = product.Description;
                 objFromDb.CategoryId = product.CategoryId;
                 objFromDb.Author = product.Author;
-                if(objFromDb.ImageUrl != null)
-                {
-                    objFromDb.ImageUrl = product.ImageUrl;
-                }
+                //if(objFromDb.ImageUrl != null)
+                //{
+                //    objFromDb.ImageUrl = product.ImageUrl;
+                //}
             }
         }
     }
